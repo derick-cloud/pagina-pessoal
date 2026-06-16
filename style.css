@@ -1,0 +1,101 @@
+/* ===== Reset ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Base / Body ===== */
+body{
+    background-color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 16px;
+}
+
+/* ===== Tipografia ===== */
+h1{
+    text-align: center;
+}
+h1, h2, h3{
+    color: #3a86ff;
+}
+p{
+    color: #222222;
+}
+a{
+    color: #3a86ff;
+    text-decoration: none;
+    cursor: pointer;
+}
+a:hover{
+    color: #ffffff;
+}
+li{
+    list-style-type: none;
+}
+
+/* ===== Imagem ===== */
+img {
+    border-radius: 50%;
+    max-width: 300px;
+}
+
+/* ===== Header e Navegação ===== */
+header{
+    text-align: center;
+    border-bottom: 2px solid #3a86ff;
+    background-color: #222222;
+}
+header a{
+    padding: 16px;
+}
+nav{
+    padding: 32px;
+    margin: 16px;
+    border-bottom: 2px solid #3a86ff;
+}
+nav a{
+    display: inline-block;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+nav a:hover{
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+/* ===== Seções ===== */
+.secao{
+    margin: 16px;
+    padding: 16px;
+    border-bottom: 1px solid #3a86ff;
+}
+
+/* ===== Footer / Contato ===== */
+footer{
+    background-color: #222222;
+}
+footer p{
+    color: #ffffff;
+}
+#contato{
+    margin: 16px;
+    padding: 16px;
+    border-bottom: 1px solid #3a86ff;
+    text-align: center;
+}
+
+/* ===== Botão ===== */
+button{
+    background-color: #3a86ff;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+}
