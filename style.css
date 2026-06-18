@@ -44,7 +44,9 @@ img {
 
 /* ===== Header e Navegação ===== */
 header{
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     border-bottom: 2px solid #3a86ff;
     background-color: #222222;
 }
@@ -52,6 +54,9 @@ header a{
     padding: 16px;
 }
 nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
     padding: 32px;
     margin: 16px;
     border-bottom: 2px solid #3a86ff;
@@ -59,7 +64,6 @@ nav{
 nav a{
     display: inline-block;
     padding: 8px 16px;
-    cursor: pointer;
 }
 nav a:hover{
     text-decoration: underline;
@@ -67,7 +71,7 @@ nav a:hover{
 }
 
 /* ===== Seções ===== */
-.secao{
+.secao{ 
     margin: 16px;
     padding: 16px;
     border-bottom: 1px solid #3a86ff;
@@ -86,6 +90,12 @@ footer p{
     border-bottom: 1px solid #3a86ff;
     text-align: center;
 }
+.contato{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
 
 /* ===== Botão ===== */
 button{
@@ -95,7 +105,21 @@ button{
     padding: 15px 32px;
     text-align: center;
     text-decoration: none;
-    display: inline-block;
     font-size: 16px;
     cursor: pointer;
+}
+
+/* ===== Projetos ===== */
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.card{
+    flex: 1 1 200px;
+    border: 1px solid #3a86ff;
+    padding: 16px;
+}
+.card-destaque{
+    flex-grow: 2;
 }
