@@ -5,13 +5,18 @@
     box-sizing: border-box;
 }
 
-/* ===== Base / Body ===== */
+/* ===== Base / Body (layout da página em Grid) ===== */
 body{
     background-color: #ffffff;
     font-family: 'Inter', sans-serif;
     font-size: 16px;
     line-height: 1.6;
     margin: 16px;
+    display: grid;
+    grid-template-areas:        /* 3 áreas empilhadas: header, main, footer */
+        "cabecalho"
+        "conteudo"
+        "rodape";
 }
 
 /* ===== Tipografia ===== */
@@ -37,13 +42,14 @@ li{
 }
 
 /* ===== Imagem ===== */
-img {
+img{
     border-radius: 50%;
     max-width: 300px;
 }
 
 /* ===== Header e Navegação ===== */
 header{
+    grid-area: cabecalho;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -70,8 +76,11 @@ nav a:hover{
     color: #ffffff;
 }
 
-/* ===== Seções ===== */
-.secao{ 
+/* ===== Conteúdo principal ===== */
+main{
+    grid-area: conteudo;
+}
+.secao{
     margin: 16px;
     padding: 16px;
     border-bottom: 1px solid #3a86ff;
@@ -79,6 +88,7 @@ nav a:hover{
 
 /* ===== Footer / Contato ===== */
 footer{
+    grid-area: rodape;
     background-color: #222222;
 }
 footer p{
@@ -109,17 +119,17 @@ button{
     cursor: pointer;
 }
 
-/* ===== Projetos ===== */
+/* ===== Projetos (galeria em Grid) ===== */
 .galeria{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 16px;
 }
 .card{
-    flex: 1 1 200px;
     border: 1px solid #3a86ff;
     padding: 16px;
 }
-.card-destaque{
-    flex-grow: 2;
+.card.destaque{
+    grid-column: span 2;   /* ocupa 2 das 3 colunas */
+    align-self: center;
 }
