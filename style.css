@@ -9,7 +9,7 @@
 body{
     background-color: #ffffff;
     font-family: 'Inter', sans-serif;
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.6;
     margin: 16px;
     display: grid;
@@ -22,6 +22,7 @@ body{
 /* ===== Tipografia ===== */
 h1{
     text-align: center;
+    font-size: clamp(1.5rem, 5vw, 5rem);
 }
 h1, h2, h3{
     color: #3a86ff;
@@ -44,7 +45,8 @@ li{
 /* ===== Imagem ===== */
 img{
     border-radius: 50%;
-    max-width: 300px;
+    max-width: 100%;
+    height: auto;
 }
 
 /* ===== Header e Navegação ===== */
@@ -53,15 +55,17 @@ header{
     display: flex;
     flex-direction: column;
     align-items: center;
+    min-height: 60vh;
     border-bottom: 2px solid #3a86ff;
     background-color: #222222;
 }
 header a{
-    padding: 16px;
+    padding: 2em;
 }
 nav{
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;  /* ← links pulam pra próxima linha quando não cabem */
+    justify-content: center; /* centralizado fica melhor quando quebra */
     gap: 16px;
     padding: 32px;
     margin: 16px;
@@ -119,17 +123,28 @@ button{
     cursor: pointer;
 }
 
-/* ===== Projetos (galeria em Grid) ===== */
+/* ===== Projetos (galeria em Grid, mobile-first) ===== */
 .galeria{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    column-gap: 16px;
+    grid-template-columns: 1fr;   /* base: 1 coluna (celular) */
+    gap: 16px;
 }
 .card{
     border: 1px solid #3a86ff;
     padding: 16px;
 }
 .card.destaque{
-    grid-column: span 2;   /* ocupa 2 das 3 colunas */
     align-self: center;
+}
+/* Tablet: 2 colunas */
+@media (min-width: 601px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Desktop: 3 colunas */
+@media (min-width: 901px) {
+    .galeria {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
