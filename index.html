@@ -3,105 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página Pessoal</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+    <meta name="description" content="Conheça os projetos de Derick Eduardo, estudante de Análise e Desenvolvimento de Sistemas, e acompanhe seu aprendizado em HTML, CSS e JavaScript.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <title>Derick Eduardo — Página Pessoal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <nav id="nav-bar">
-          <a href="#sobre-mim">Sobre mim</a>
-          <a href="#meus-objetivos">Meus Objetivos</a>
-          <a href="#habilidades">Habilidades</a>
-          <a href="#estudos">Estudo</a>
-          <a href="#projetos">Projetos</a>
-          <a href="#contato">Contato</a>
+            <a href="#inicio" class="logo">Derick<span>.</span></a>
+
+            <!-- Botão do menu: só aparece no celular (ver style.css) -->
+            <!-- aria-expanded: aberto ou fechado | aria-controls: id do menu que ele controla -->
+            <button type="button" class="botao-menu" id="botao-menu"
+                    aria-label="Menu" aria-expanded="false" aria-controls="menu-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="menu-links">
+                <a href="#projetos">Projetos</a>
+                <a href="#sobre-mim">Sobre mim</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#contato" class="btn-nav">Contato</a>
+            </div>
         </nav>
-        
-        <img src="minha-foto.png" alt="Foto de perfil de Derick Eduardo">
-        <h1>Derick Eduardo</h1>
-        <a href="https://www.instagram.com/derickeduardo_/">Instagram</a>
-        <a href="https://www.linkedin.com/feed/">LinkedIn</a>
-        <a href="https://github.com/?locale=pt-br">GitHub</a>
     </header>
-    
+
     <main>
 
-        <section id="sobre-mim" class="secao">
-        
-            <h2>Sobre mim</h2>
-                  
-            <p>Sou estudante de Análise e Desenvolvimento de Sistemas e estou aprendendo desenvolvimento web.</p>
-            <h3>Meus hobbies</h3>
-            <ul>
-                <li>Ler</li>
-                <li>Jogar videogame</li>
-                <li>Caminhar ou correr</li>
-                <li>Escutar música</li>
-                <li>Academia</li>
-            </ul>
-        </section>
-        
-        <section id="meus-objetivos" class="secao">
-            <h2>Meus Objetivos</h2>
-            <h3>Objetivo Principal</h3>
-            <p>Quero aprimorar minhas habilidades para criar páginas e aplicativos otimizados, com código limpo.</p>
-        </section>
-        
-        <section id="habilidades" class="secao">
-            <h2>Habilidades</h2>
-            <h3>Habilidades técnicas</h3>
-            <ul>
-                <li>HTML</li>
-                <li>CSS básico</li>
-                <li>JavaScript básico</li> 
-                <li>Banco de Dados básico</li>
-                <li>Git e GitHub</li>
-                <li>Inglês básico</li>
-            </ul>
-            <h3>Habilidades comportamentais</h3>
-            <ul>
-                <li>Comunicação</li>
-                <li>Trabalho em Equipe</li>
-                <li>Aprendizado rápido</li>
-            </ul>
-        </section>
-        
-        <section id="estudos" class="secao">
-            <h2>O que estou estudando</h2>
-            <ol>
-                <li>HTML semântico</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ol>
-        </section>
-        
-        <section id="projetos" class="secao">
-            <h2>Projetos</h2>
-            <div class="galeria">
-                <article class=" card destaque">
-                    <h3>Página pessoal</h3>
-                    <p>Página com HTML semântico e CSS.</p>
-                </article>
-                <article class="card">
-                    <h3>Landing page</h3>
-                    <p>Projeto futuro com Flexbox.</p>
-                </article>
-                <article class="card">
-                    <h3>To-do list</h3>
-                    <p>Projeto futuro com JavaScript.</p>
-                </article>
+        <!-- ===== Hero: apresentação + foto ===== -->
+        <section id="inicio" class="hero">
+            <div class="hero-texto">
+                <p class="rotulo">Desenvolvedor web em formação</p>
+                <h1>Derick Eduardo<span>.</span></h1>
+                <p class="resumo">Estudo Análise e Desenvolvimento de Sistemas e crio páginas responsivas com HTML, CSS e JavaScript.</p>
+                <a href="#projetos" class="btn">Ver projetos <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-foto">
+                <img src="minha-foto.png" alt="Derick Eduardo">
+                <span aria-hidden="true">&lt;/&gt;</span>
             </div>
         </section>
 
+        <section id="projetos" class="card">
+            <h2>Projetos</h2>
+            <article class="projeto">
+                <div class="preview">
+                    <img src="previa-portfolio.jpg" alt="Prévia da página inicial do portfólio">
+                </div>
+                <div class="descricao">
+                    <p class="rotulo">HTML · CSS · JavaScript</p>
+                    <h3>Portfólio pessoal</h3>
+                    <p>Criei esta página para praticar layouts responsivos. O menu acompanha a leitura, funciona pelo teclado e se adapta a telas pequenas.</p>
+                    <a class="codigo" href="https://github.com/derick-cloud/pagina-pessoal" target="_blank" rel="noopener noreferrer" aria-label="Ver código no GitHub (abre em nova aba)">Ver código no GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+        </section>
+
+        <div class="perfil">
+            <section id="sobre-mim" class="card">
+                <h2>Sobre mim</h2>
+                <p>Meu objetivo é desenvolver sites e aplicativos rápidos, com código fácil de entender. Hoje estudo HTML semântico, CSS e JavaScript.</p>
+                <p>Fora dos estudos, gosto de ler, ouvir música, jogar videogame, correr e treinar na academia.</p>
+            </section>
+            <section id="habilidades" class="card">
+                <h2>Habilidades</h2>
+                <h3>Tecnologias</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS básico</li>
+                    <li>JavaScript básico</li>
+                    <li>Git e GitHub</li>
+                    <li>Banco de dados básico</li>
+                </ul>
+                <h3>Outras habilidades</h3>
+                <p>Comunicação, trabalho em equipe, aprendizado rápido e inglês básico.</p>
+            </section>
+        </div>
     </main>
-    
+
     <footer>
         <div class="contato" id="contato">
-         <p>Para poder contratar meus serviços:</p>
-         <button class="btn" id="button">clique aqui</button>
-        <p>Feito por Derick Eduardo</p>
+            <h2>Vamos conversar?</h2>
+            <a href="mailto:derickeduardo22@gmail.com" class="btn">Enviar e-mail</a>
+            <div class="redes">
+                <a href="https://www.instagram.com/derickeduardo_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.2"/>
+                    </svg>
+                    Instagram
+                </a>
+                <a href="https://www.linkedin.com/in/derick-eduardo-0a98832bb/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <circle cx="5" cy="5" r="2.1"/><path d="M3 9h4v12H3zM10 9h3.7v1.7C15 8.2 21 7.4 21 14v7h-4v-6.4c0-3.3-3.1-3.1-3.1 0V21H10z"/>
+                    </svg>
+                    LinkedIn
+                </a>
+                <a href="https://github.com/derick-cloud" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre em nova aba)">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                        <path d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.05c-3.06.67-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .93-.3 3.03 1.13a10.4 10.4 0 0 1 5.5 0c2.1-1.43 3.02-1.13 3.02-1.13.61 1.52.23 2.64.12 2.92.7.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.16-5.03 5.43.4.35.75 1.02.75 2.06v2.99c0 .3.2.64.76.53A11 11 0 0 0 12 1Z"/>
+                    </svg>
+                    GitHub
+                </a>
+            </div>
+            <p class="creditos">Feito por Derick Eduardo</p>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
